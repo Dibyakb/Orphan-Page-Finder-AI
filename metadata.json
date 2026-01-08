@@ -1,0 +1,5 @@
+{
+  "name": "OrphanPage Finder AI",
+  "description": "A client-side web crawler that maps internal website links to identify potential orphaned pages and analyzes site structure using Gemini AI.",
+  "requestFramePermissions": []
+}
